@@ -29,16 +29,10 @@ supabase/.branches/
 supabase/.temp/
 
 # Generated run artifacts
-# These are produced per user run and should not be committed from the root
-# of the repo. The exception is examples/mini-twenty/, which IS committed.
-/server/
-/client/
-/docs/scope.md
-/docs/reference-brief.md
-/docs/prd.md
-/docs/decisions.md
-/docs/user-stories.md
-/docs/api-contract.md
+# This fork commits its AwardNights run (server/, client/, docs/) on purpose.
+# Build output, dependencies and local databases stay ignored.
+/client/dist/
+.env
 
 # Logs
 logs/
@@ -89,3 +83,8 @@ presenter/node_modules/
 examples/**/node_modules/
 examples/**/*.db
 !examples/ghost-lite/.sprint-zero/
+
+# Local SQLite databases (local data layer)
+*.db
+*.db-wal
+*.db-shm
